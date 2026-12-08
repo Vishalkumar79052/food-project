@@ -1,0 +1,610 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    background-color: #ffffff;
+    color: #555555;
+    font-family: 'Lato', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+}
+
+.row {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.clearfix {
+    zoom: 1;
+}
+
+.clearfix::after {
+    content: ".";
+    clear: both;
+    display: block;
+    height: 0;
+    visibility: hidden;
+}
+
+/* ---------- HEADER & NAVIGATION ---------- */
+
+header {
+    position: relative;
+    background-image: linear-gradient(rgba(8, 7, 7, 0.6), rgba(21, 21, 21, 0.8)),
+        url('img/kids-healthy-food-background-preparation-lunchbox_53876-129254.avif');
+    height: 100vh;
+    min-height: 540px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 240%;
+    font-weight: 300;
+    text-transform: uppercase;
+    word-spacing: 4px;
+    letter-spacing: 1px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.25;
+}
+
+.hero_text {
+    position: absolute;
+    width: 1140px;
+    max-width: 92%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.btn:link,
+.btn:visited,
+input[type="submit"] {
+    display: inline-block;
+    padding: 10px 30px;
+    text-decoration: none;
+    font-weight: 300;
+    border-radius: 200px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn_A:link,
+.btn_A:visited,
+input[type="submit"] {
+    background-color: #dd374d;
+    color: #ffffff;
+    border: 2px solid #dd374d;
+    margin-right: 15px;
+}
+
+.btn_B:link,
+.btn_B:visited {
+    border: 2px solid #dd374d;
+    color: #dd374d;
+    background-color: transparent;
+}
+
+.btn_A:hover,
+.btn_A:active,
+input[type="submit"]:hover,
+input[type="submit"]:active {
+    background-color: #c2283c;
+    border-color: #c2283c;
+    color: #ffffff;
+}
+
+.btn_B:hover,
+.btn_B:active {
+    background-color: #dd374d;
+    border-color: #dd374d;
+    color: #ffffff;
+}
+
+.logo {
+    height: 85px;
+    width: auto;
+    float: left;
+    margin-top: 15px;
+    opacity: 0.9;
+    border-radius: 50%;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.logo:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+.main-img {
+    float: right;
+    list-style: none;
+    margin-top: 45px;
+}
+
+.main-img li {
+    display: inline-block;
+    margin-left: 36px;
+}
+
+.main-img li a:link,
+.main-img li a:visited {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 90%;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom-color 0.2s ease;
+}
+
+.main-img li a:hover,
+.main-img li a:active {
+    border-bottom: 2px solid #dd374d;
+}
+
+.mobile-nav-icon {
+    display: none;
+    float: right;
+    margin-top: 32px;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 180%;
+    cursor: pointer;
+    line-height: 1;
+}
+
+/* ---------- SHARED SECTION & TYPOGRAPHY ---------- */
+
+section {
+    padding: 80px 0;
+}
+
+h2 {
+    font-weight: 300;
+    text-transform: uppercase;
+    font-size: 180%;
+    word-spacing: 2px;
+    text-align: center;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+h2::after {
+    display: block;
+    background-color: #ff4500;
+    content: " ";
+    height: 2px;
+    width: 100px;
+    margin: 30px auto 0 auto;
+}
+
+h3 {
+    font-weight: 400;
+    text-transform: uppercase;
+    font-size: 110%;
+    margin-bottom: 15px;
+}
+
+h4 {
+    font-weight: 400;
+    text-transform: uppercase;
+    font-size: 105%;
+    margin-bottom: 12px;
+}
+
+/* ---------- FEATURES ---------- */
+
+.long-copy {
+    line-height: 145%;
+    width: 70%;
+    margin-left: 15%;
+    margin-bottom: 30px;
+}
+
+.box {
+    padding: 1%;
+}
+
+.box p {
+    font-size: 90%;
+    line-height: 145%;
+}
+
+.icon {
+    font-size: 200%;
+    color: #ff4500;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.icon-small {
+    color: #ff4500;
+    font-size: 110%;
+    width: 24px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+/* ---------- MEALS SHOWCASE ---------- */
+
+.section-meals {
+    padding: 0;
+}
+
+.meals-showcase {
+    width: 100%;
+    list-style: none;
+}
+
+.meals-showcase li {
+    display: block;
+    float: left;
+    width: 25%;
+}
+
+.meals {
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+    background-color: #000000;
+}
+
+.meals img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    opacity: 0.8;
+    transform: scale(1.06);
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.meals img:hover {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* ---------- HOW IT WORKS ---------- */
+
+.section-works {
+    background-color: #f9f9f9;
+}
+
+.step-box:first-child {
+    text-align: right;
+    padding-right: 3%;
+    margin-top: 20px;
+}
+
+.step-box:last-child {
+    padding-left: 3%;
+    margin-top: 50px;
+}
+
+.IMG {
+    width: 45%;
+    max-width: 260px;
+    height: auto;
+    border-radius: 16px;
+}
+
+.work--step {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 36px;
+}
+
+.work--step:last-of-type {
+    margin-bottom: 50px;
+}
+
+.work--step div {
+    color: #ff4500;
+    border: 2px solid #ff4500;
+    border-radius: 50%;
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 140%;
+    font-weight: 400;
+}
+
+.work--step p {
+    line-height: 145%;
+}
+
+.btn-app img {
+    height: 50px;
+    width: auto;
+    margin-right: 12px;
+    vertical-align: middle;
+}
+
+/* ---------- CITIES ---------- */
+
+.city-img,
+.box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 15px;
+    opacity: 0.95;
+    border-radius: 4px;
+}
+
+.cities-features {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 90%;
+}
+
+.cities-features a:link,
+.cities-features a:visited {
+    color: #dd374d;
+    text-decoration: none;
+    border-bottom: 1px solid #dd374d;
+    padding-bottom: 1px;
+    transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+
+.cities-features a:hover,
+.cities-features a:active {
+    color: #555555;
+    border-bottom-color: transparent;
+}
+
+/* ---------- TESTIMONIALS ---------- */
+
+.customer-testimonial {
+    background-image: linear-gradient(rgba(8, 7, 7, 0.7), rgba(21, 21, 21, 0.85)),
+        url('img/healthy-food-lunch-boxes-assortment-view_23-2149060403.avif');
+    min-height: 520px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    background-attachment: fixed;
+}
+
+blockquote {
+    padding: 2%;
+    font-style: italic;
+    line-height: 145%;
+    margin-top: 30px;
+    position: relative;
+}
+
+blockquote::before {
+    content: '\201C';
+    display: block;
+    font-size: 400%;
+    position: absolute;
+    top: -10px;
+    left: -6px;
+}
+
+cite {
+    font-size: 90%;
+    font-style: normal;
+    display: block;
+    margin-top: 25px;
+}
+
+cite img {
+    border-radius: 50%;
+    height: 48px;
+    width: 48px;
+    object-fit: cover;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* ---------- PLANS ---------- */
+
+.section-plans {
+    background-color: #f4f4f4;
+}
+
+.plan-box {
+    background-color: #ffffff;
+    border-radius: 6px;
+    width: 90%;
+    margin-left: 5%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.plan-box div {
+    padding: 18px;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.plan-box div:first-child {
+    background-color: #fcfcfc;
+}
+
+.plan-box div:last-child {
+    border-bottom: 0;
+    text-align: center;
+}
+
+.plan-price {
+    font-size: 280%;
+    margin-bottom: 6px;
+    font-weight: 100;
+    color: #ff4500;
+}
+
+.plan-price span {
+    font-size: 35%;
+    font-weight: 300;
+    color: #555555;
+}
+
+.plan-box ul {
+    list-style: none;
+}
+
+.plan-box ul li {
+    padding: 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 90%;
+}
+
+/* ---------- CONTACT FORM ---------- */
+
+.contact-form {
+    width: 60%;
+    margin: 0 auto;
+}
+
+.contact-form .row {
+    margin-bottom: 14px;
+}
+
+.contact-form label {
+    display: inline-block;
+    padding-top: 6px;
+}
+
+.contact-form .checkbox-label {
+    padding-top: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 4px;
+    border: 1px solid #cccccc;
+    font-family: inherit;
+    font-size: 90%;
+    color: #555555;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+input[type="checkbox"] {
+    margin: 10px 4px 10px 0;
+}
+
+.form-status {
+    margin-top: 12px;
+    font-size: 85%;
+    color: #2a7f3e;
+    min-height: 1.2em;
+}
+
+/* ---------- FOOTER ---------- */
+
+footer {
+    background-color: #333333;
+    font-size: 80%;
+    padding: 50px 0;
+}
+
+.footer-nav {
+    float: left;
+    list-style: none;
+}
+
+.social-link {
+    float: right;
+    list-style: none;
+}
+
+.footer-nav li,
+.social-link li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.footer-nav li:last-child,
+.social-link li:last-child {
+    margin-right: 0;
+}
+
+.footer-nav li a:link,
+.footer-nav li a:visited,
+.social-link li a:link,
+.social-link li a:visited {
+    text-decoration: none;
+    color: #999999;
+    border: 0;
+    transition: color 0.2s ease;
+}
+
+.footer-nav li a:hover,
+.footer-nav li a:active,
+.social-link li a:hover,
+.social-link li a:active {
+    color: #dddddd;
+}
+
+.social-link li a {
+    font-size: 140%;
+}
+
+footer p {
+    text-align: center;
+    color: #999999;
+    font-size: 90%;
+    margin-top: 30px;
+}
+
+.fb:hover {
+    color: #3b5998;
+}
+
+.youtube:hover {
+    color: #ff0000;
+}
+
+.insta:hover {
+    color: #e4405f;
+}
+
+.twitter:hover {
+    color: #00aced;
+}
+
+.linkedin:hover {
+    color: #0077b5;
+}
